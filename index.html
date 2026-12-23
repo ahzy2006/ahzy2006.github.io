@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智牧灵眸 - AI动物健康早筛与个性化饲喂系统</title>
+<style>
+  body{margin:0;font-family:"Microsoft YaHei",sans-serif;background:#f4f7f6;color:#1f2d2b;}
+  header{background:linear-gradient(135deg,#0f6b5c,#1fa385);color:#fff;padding:20px 30px;display:flex;justify-content:space-between;align-items:center;}
+  header h1{margin:0;font-size:22px;}
+  header span{font-size:13px;opacity:.9;}
+  .wrap{max-width:1100px;margin:24px auto;padding:0 18px;}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 3px 10px rgba(0,0,0,.06);}
+  .card h3{margin:0 0 8px;font-size:14px;color:#55706b;}
+  .num{font-size:26px;font-weight:bold;color:#0f6b5c;}
+  .panel{background:#fff;border-radius:12px;padding:18px;margin-top:18px;box-shadow:0 3px 10px rgba(0,0,0,.06);}
+  .panel h2{margin:0 0 12px;font-size:17px;color:#123f37;}
+  table{width:100%;border-collapse:collapse;font-size:14px;}
+  th,td{padding:10px 8px;border-bottom:1px solid #e6efed;text-align:left;}
+  th{background:#eef7f5;color:#28584f;}
+  .warn{color:#d9534f;font-weight:bold;}
+  .ok{color:#1b8f6a;font-weight:bold;}
+  .mid{color:#d98b19;font-weight:bold;}
+  .tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#e6f5f1;color:#0f6b5c;}
+  .feed{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .box{background:#f8fbfa;border:1px dashed #b7d8d1;border-radius:10px;padding:12px;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>智牧灵眸 · 智慧动科AI监测平台</h1>
+    <span>AI视觉行为识别 + 声纹咳嗽预警 + 个性化饲喂辅助</span>
+  </div>
+  <span>2025级动科三班 毕峥 2025109041</span>
+</header>
+<div class="wrap">
+  <div class="cards">
+    <div class="card"><h3>监测栏位</h3><div class="num">36</div><span class="tag">3号育肥舍</span></div>
+    <div class="card"><h3>今日采食异常</h3><div class="num">3</div><span class="tag">AI早筛</span></div>
+    <div class="card"><h3>咳嗽声纹预警</h3><div class="num">1</div><span class="tag">需复核</span></div>
+    <div class="card"><h3>平均日增重</h3><div class="num">815g</div><span class="tag">正常区间</span></div>
+  </div>
+
+  <div class="panel">
+    <h2>一、个体健康与行为早筛列表</h2>
+    <table>
+      <tr><th>耳标/编号</th><th>采食时长</th><th>活动量</th><th>声纹特征</th><th>AI综合判定</th><th>建议措施</th></tr>
+      <tr><td>Z-0218</td><td>42min（↓18%）</td><td>偏低</td><td>偶发干咳</td><td class="warn">高风险预警</td><td>隔离观察、测温、兽医复核</td></tr>
+      <tr><td>Z-0225</td><td>58min</td><td>正常</td><td>无异常</td><td class="ok">健康</td><td>维持当前饲喂</td></tr>
+      <tr><td>Z-0231</td><td>51min（↓7%）</td><td>偏少</td><td>无异常</td><td class="mid">轻度关注</td><td>检查料槽与饮水</td></tr>
+      <tr><td>Z-0236</td><td>62min</td><td>活跃</td><td>无异常</td><td class="ok">健康</td><td>维持当前饲喂</td></tr>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h2>二、个体个性化饲喂建议（动科规则库生成）</h2>
+    <div class="feed">
+      <div class="box">
+        <b>目标个体：Z-0218（育肥前期，约68kg）</b>
+        <p>异常标签：采食下降+活动减少+声纹干咳</p>
+        <p>建议：先排查呼吸道疾病；暂缓提高精料比例；饮水中补充电解多维；确诊后按兽医方案处理。</p>
+      </div>
+      <div class="box">
+        <b>目标个体：Z-0225（育肥前期，约70kg）</b>
+        <p>采食与活动正常，日增重良好。</p>
+        <p>建议：维持消化能13.4MJ/kg、粗蛋白16%左右配方；自由饮水，定期监测背膘与料肉比。</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
